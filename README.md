@@ -8,7 +8,7 @@ The first launch inserts the sample subject list and weekly class blocks transcr
 
 1. Install Android Studio and its bundled JDK 17.
 2. In SDK Manager, install Android SDK Platform 35 and Build Tools 35.x.
-3. Open this project directory in Android Studio and allow Gradle sync to finish. Gradle may need internet access once to fetch AndroidX/Compose/Room build dependencies. The installed app itself has no network permission and runs offline.
+3. Open this project directory (`build-a-complete-native-android-college`) in Android Studio and allow Gradle sync to finish. Gradle may need internet access once to fetch AndroidX/Compose/Room build dependencies. The installed app itself has no network permission and runs offline.
 4. Select **Build > Build Bundle(s) / APK(s) > Build APK(s)**. Android Studio creates a debug-signed APK at `app/build/outputs/apk/debug/app-debug.apk`.
 5. Connect an Android phone with USB debugging enabled and choose **Run**, or copy the APK to the phone and open it to install. If prompted, allow installation from that file manager.
 
